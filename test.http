@@ -1,0 +1,14 @@
+### Create a new AA document
+POST http://127.0.0.1:5000/aa
+Content-Type: application/json
+
+{
+  "title": "My First Document",
+  "description": "This is a test"
+}
+
+
+### Get all AA documents
+GET http://127.0.0.1:5000/aa
+
+
